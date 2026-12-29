@@ -55,3 +55,7 @@ The hero is an original AI-generated image of a male trainer coaching an adult f
 ## Homepage image audit — October 19, 2026
 
 Added three distinct supporting stock photographs to the homepage, with responsive layout, descriptive alt text, explicit dimensions, lazy loading and local optimized WebP assets. Existing hero imagery remains. Source and license references are in `PHOTO-SOURCES.md`. Standing rule: every homepage should contain four to five distinct, relevant photographs; repeated hero crops and logos do not count.
+
+## Current stock hero — 2026-12-29
+
+Replaced the earlier generated hero artwork with locally stored Pexels photograph 24809799 (`assets/forge-hero.webp`). It is illustrative stock, not a team member, patient, client result, project, listing or endorsement. Source and license are recorded in `PHOTO-SOURCES.md`. Desktop and mobile crop verification is required on the deployed URL.
